@@ -24,7 +24,9 @@ textures/liquids/pool2
 textures/liquids/lavafloor
 textures/liquids/kc_fogcloud3
 
-Only one is water, the other too are (obviously) lava and fog. So far I’ve got them all at least scrolling correctly and bobbing up and down, but I can’t get the transparancy to work for the water yet. I’ll keep working on it. I’ll try to upload a pk3 with the new shader later tonight if I’ve got time.
+Only one is water, the other too are (obviously) lava and fog. So far I’ve got them all at least scrolling correctly and bobbing up and down.
+
+There is a testmap for water called liquid_test
 
 
 **MAPPING: WEAPONS**
@@ -124,6 +126,7 @@ It is possible with trepidation for level designers to specify specific areas of
     
     //=============================================================================
 
+A sample map is included called "gravtest"
 
 **TEXTURE NAMING PROTOCOL**
 
