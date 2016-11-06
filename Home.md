@@ -7,4 +7,7 @@ We are currently moving our online manual to this wiki, during this process docu
 * [Random Map Rotations](https://github.com/q3shafe/trepidation/wiki/Random-Map-Rotations)
 
 Trepidation Online Manual:
-[http://trepidation.n5net.com/manual/](http://trepidation.n5net.com/manual/)
+* [http://trepidation.n5net.com/manual/](http://trepidation.n5net.com/manual/)
+
+Trepidation Homepage:
+* [http://trepidation.n5net.com/](http://trepidation.n5net.com/)
