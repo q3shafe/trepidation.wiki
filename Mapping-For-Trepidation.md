@@ -6,13 +6,17 @@ SkareKrow has put together a kit to aid in mapping for Trepidation with Q3 Radia
 
 We’ll eventually have to recompile GtkRadiant itself with some new tools for the vehichles and whatever weapons we come up with…
 
-The biggest challenge the mappers are having at the moment is all of the textures have to be original or fall under the GPL or equivilant license..
+The biggest challenge the mappers are having at the moment is all of the textures have to be original or fall under the GPL or equivalent license..
 
 The current development build has a lot of textures in the zpakX-openmedia.pk3 which are all gpl. And of course anything in any Trep original map.
+
 
 **MAPPING: LADDERS**
 
 Trepidation offers Ladder support that the original Quake3 code lacked. Map designers should make a box around your ladders. This box should be given a texture of “common/ladderclip”. Make the box a lot smaller than you would in EF.
+
+Unlike EF, the ladderclip cant take up alot of space. It needs to be just over the ladder because it acts as a clip that stops you but you can still climb up. This means you cant go onto the ladder and hold the jump button to go up like EF. You have to face the ladder and move forward.
+
 
 **MAPPING: LIQUID, LAVA, AND FOG.**
 
@@ -22,6 +26,7 @@ textures/liquids/kc_fogcloud3
 
 Only one is water, the other too are (obviously) lava and fog. So far I’ve got them all at least scrolling correctly and bobbing up and down, but I can’t get the transparancy to work for the water yet. I’ll keep working on it. I’ll try to upload a pk3 with the new shader later tonight if I’ve got time.
 
+
 **MAPPING: WEAPONS**
 
 At this time, the new weapons do not have corresponding entities in Trepidation, they use the standard quake 3 weapon names. Here are the replacements:
@@ -29,6 +34,7 @@ At this time, the new weapons do not have corresponding entities in Trepidation,
 Flame Thrower – Lightning Gun
 Singularity Cannon – Rocket Launcher
 Gauss Rifle – Rail Gun
+
 
 **REVOLVING DOORS**
 
@@ -56,6 +62,7 @@ QUAKED statement for the mappers to use.
 Your mapper *should* know how to deal with this, but the programmer should also have a little insight on this as well. This is an entity definition for Q3Radiant. When added into the file, entities.def (via a text editor) , this will appear as an option available to the mapper when adding objects into the map, such as spawnpoints, weapons, and in this case, doors. The first line is very important as that tells the function in our actual code what spawnflags will be used for this particular object. The order of objects in the first line must not be altered in anyway, as that will cause instructional problems between the map's options and the code's functions.
 
 The remaining lines in the statement gives the mapper extra information on what to add to the object to actually make it work. Should the mapper forget some required values, such as the speed, we have placed a condition in our code so that a default value is used if this happens.
+
 
 **MAPPING: BREAKABLE ITEMS**
 
