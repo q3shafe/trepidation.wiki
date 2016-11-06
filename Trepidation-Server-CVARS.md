@@ -17,6 +17,7 @@ Trepidation utilizes most standard quake 3 cvars, of which you can find a pretty
 (need link)
 
 In addition Trepidation has a whole set of it’s own CVARs listed below:
+**g_MultiJumps** # - This enables multijumping, you can set this to how many times you can multijump. 0 for off.
 
 **g_instagib** 0-off/1-on : Instagib one shot kill game mode.
 
