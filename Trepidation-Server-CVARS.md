@@ -44,6 +44,8 @@ In addition Trepidation has a whole set of it’s own CVARs listed below:
 
 **g_mapfile** “filename” – This is used in conjunction with g_randommap.  This is a text file with one map name per line (no .pk3).  This file should be places in your base directory and contain one map per line.
 
+**g_AutoChangeMap** 1 - On | 0 Off This will force a server with bots enabled to the nextmap when a round is finished if there are no human players on the map. This way a server doesn't sit on the scoreboard for an unpopular map for too long.
+
 The following CVARs designate what weapons are available on each map if you turn the Flame Thrower off, the Flame Thrower will no longer spawn on maps which contain it. In the Arsenal game mode these are used to specify the weapons each player is given in their arsenal. In the Last Man Standing game mode these are used to determine which weapons can be randomly handed out at the beginning of each round
 
 * g_StartGauntlet** 0-off/1 on
