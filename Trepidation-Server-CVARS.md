@@ -46,6 +46,10 @@ In addition Trepidation has a whole set of it’s own CVARs listed below:
 
 **g_AutoChangeMap** 1 - On | 0 Off This will force a server with bots enabled to the nextmap when a round is finished if there are no human players on the map. This way a server doesn't sit on the scoreboard for an unpopular map for too long.
 
+**g_RegenHealth** 1 - On | 0 Off - If enabled health will be auto-regenerative.  Meaning that you are given 1 health every second.  
+
+**g_RegenAmmo** 1 - On | 0 Off - If enabled ammo will be auto-regenerative.  Meaning that you are given 1 ammo every second.  
+
 The following CVARs designate what weapons are available on each map if you turn the Flame Thrower off, the Flame Thrower will no longer spawn on maps which contain it. In the Arsenal game mode these are used to specify the weapons each player is given in their arsenal. In the Last Man Standing game mode these are used to determine which weapons can be randomly handed out at the beginning of each round
 
 * g_StartGauntlet** 0-off/1 on
