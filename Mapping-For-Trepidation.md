@@ -1,14 +1,12 @@
 
 
-While there is a planned EF Compatibility layer so that EF Maps will run on it as well as Quake 3 maps it has yet to be implemented. For the best luck as far as mapping for Trepidation is to use GtkRadiant or Q3Radiant, Since the game will eventually run any EF map and any Q3 map.. EF Radiant, GtkRadiant or Q3Radiant will suffice… At the moment only q3 maps will spawn weapons/ammo/etc.. (so Q3Radiant might be better in the beginning, but then again… it’s only the weapons and pickups that wont spawn right.. so your choice).
+There is a Compatibility layer so that Quake 3 and Star Trek Voyager Elite Force Maps will run on Trepidation.  For the best luck mapping for Trepidation is to use EF Radiant, GtkRadiant or Q3Radiant.  
 
 SkareKrow has put together a kit to aid in mapping for Trepidation with Q3 Radiant. You can get that here: [trepradiant.rar](http://trepidation.n5net.com/dls/trepradiant.rar). There are several threads in our forums as far as using this file. [Check them out.](http://trepidation.n5net.com/forum/index.php?board=4.0).
 
 We’ll eventually have to recompile GtkRadiant itself with some new tools for the vehichles and whatever weapons we come up with…
 
-The biggest challenge the mappers are having at the moment is all of the textures have to be original or fall under the GPL or equivalent license..
-
-The current development build has a lot of textures in the zpakX-openmedia.pk3 which are all gpl. And of course anything in any Trep original map.
+The current development build has a lot of textures in the pk3 files.
 
 
 **MAPPING: LADDERS**
