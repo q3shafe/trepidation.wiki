@@ -2,6 +2,8 @@
 
 There is a Compatibility layer so that Quake 3 and Star Trek Voyager Elite Force Maps will run on Trepidation.  For the best luck mapping for Trepidation is to use EF Radiant, GtkRadiant or Q3Radiant.  
 
+More information on the compatibility layer and known issues can be found here: [https://github.com/q3shafe/trepidation/wiki/Map-Compatibility-Layer-for-Quake-3-and-Star-Trek-Voyager-Elite-Force.](https://github.com/q3shafe/trepidation/wiki/Map-Compatibility-Layer-for-Quake-3-and-Star-Trek-Voyager-Elite-Force.)
+
 SkareKrow has put together a kit to aid in mapping for Trepidation with Q3 Radiant. You can get that here: [trepradiant.rar](http://trepidation.n5net.com/dls/trepradiant.rar). There are several threads in our forums as far as using this file. [Check them out.](http://trepidation.n5net.com/forum/index.php?board=4.0).
 
 We’ll eventually have to recompile GtkRadiant itself with some new tools for the vehichles and whatever weapons we come up with…
