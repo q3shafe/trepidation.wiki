@@ -5,17 +5,25 @@ Trepidation now supports maps originally made for Quake 3 and Star Trek Voyager 
 ### Weapon Match Ups:
 Here is how the weapons and ammo match up to trepidation for Quake 3 and Elite Force
 
-Trepidation // Quake 3 // Elite Force
-======================================
-Gauntlet // Gauntlet // Phaser
-LFO Rifle // Machine Gun // Stasis Weapon
-Shotgun // Shotgun // Scavenger Rifle
-Grenade Launcher // Grenade Launcher // Grenade Launcher
-Singularity Cannon // Rocket Launcher // Quantum Burst
-Flame Thrower // Lightning Gun // Imod
-M42 Gauss Rifle // Rail Gun // compression Rifle
-Gata Gun // Plasma Gun // Tetrion Disruptor
-Devastator // BFG // Arc Welder
+**Trepidation // Quake 3 // Elite Force**
+
+`Gauntlet // Gauntlet // Phaser`
+
+`LFO Rifle // Machine Gun // Stasis Weapon`
+
+`Shotgun // Shotgun // Scavenger Rifle`
+
+`Grenade Launcher // Grenade Launcher // Grenade Launcher`
+
+`Singularity Cannon // Rocket Launcher // Quantum Burst`
+
+`Flame Thrower // Lightning Gun // Imod`
+
+`M42 Gauss Rifle // Rail Gun // compression Rifle`
+
+`Gata Gun // Plasma Gun // Tetrion Disruptor`
+
+`Devastator // BFG // Arc Welder`
 
 
 ## Known Issues:
@@ -29,6 +37,6 @@ Devastator // BFG // Arc Welder
 **STVEF** - Does support ladders, Bots cannot traverse them, however ladders are done quite differently in Trepidation, therefore you will not be able to traverse ladders on maps made for elite force.
 
 ### Sounds:
-Trepidation had mp3 support for a moment and decided to remove it due to licensing of the mp3 format.  Trepidation currently support .wav and .ogg (.ogg is the preference). Star Trek Voyager Maps that contain custom music or sounds in mp3 format are not supported.
+Trepidation had mp3 support for a moment and decided to remove it due to licensing of the mp3 format.  Trepidation currently supports .wav and .ogg (.ogg is the preference). Star Trek Voyager Maps that contain custom music or sounds in mp3 format are not supported.
 
 
